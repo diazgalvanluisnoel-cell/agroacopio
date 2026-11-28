@@ -1,0 +1,8 @@
+pocketbase
+pocketbase.exe
+*.zip
+CHANGELOG.md
+LICENSE.md
+pb_data/backups/
+node_modules/
+.idea/
