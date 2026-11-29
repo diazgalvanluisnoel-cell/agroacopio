@@ -9,13 +9,13 @@ Gestión de un centro de acopio agropecuario.
 | App Android | `mobile/` | Flutter 3.47.9 |
 
 ## Requisitos
-- PocketBase **0.40.6**
+- PocketBase **0.41.1**
 - Node.js **20 o superior**
 
 ## 1. Servidor
 
-1. Descargar PocketBase 0.40.6 para su sistema desde
-   https://github.com/pocketbase/pocketbase/releases/tag/v0.40.6
+1. Descargar PocketBase 0.41.1 para su sistema desde
+   https://github.com/pocketbase/pocketbase/releases/tag/v0.41.1
    (Windows: `pocketbase_0.40.6_windows_amd64.zip`).
 2. Copiar el ejecutable dentro de `backend/`, junto a `pb_hooks/` y `pb_migrations/`.
 3. En una terminal, dentro de `backend/`:
